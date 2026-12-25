@@ -12,7 +12,7 @@
 const BOOKS = [
   {
     title: "Man ka lalach ",
-    image: "./b10.png",
+    image: " /image /b10.png",
     price: 199,
     oldPrice: 299,
     category: "Self Growth",
