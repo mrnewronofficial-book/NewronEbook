@@ -12,7 +12,7 @@
 const BOOKS = [
   {
     title: "Man ka lalach ",
-    image: "/image/b10.png",
+    image: "./b10.png",
     price: 199,
     oldPrice: 299,
     category: "Self Growth",
@@ -62,7 +62,7 @@ const BOOKS = [
   },*/
   {
     title: "Khud ka nirmaan",
-  image: "./image/b12.png",
+  image: "./image /b12.png",
   price: 99,
   oldPrice: 199,
   category: "Self Growth",
@@ -96,7 +96,7 @@ const BOOKS = [
   },*/
   {
     title: "The art of comunication",
-    image: "/image /1797956060820.png",
+    image: "/1797956060820.png",
     price: 99,
     oldPrice: 199,
     category: "communication",
@@ -116,7 +116,7 @@ const BOOKS = [
   },*/
   {
     title: "Prime soul",
-    image: "/image /b11.png",
+    image: "./b11.png",
     price: 199,
     oldPrice: 280,
     category: "Self - improvement",
