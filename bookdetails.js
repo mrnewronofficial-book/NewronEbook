@@ -12,7 +12,7 @@
 const BOOKS = [
   {
     title: "Man ka lalach ",
-    image: "/image /b10.png",
+    image: "/image/b10.png",
     price: 199,
     oldPrice: 299,
     category: "Self Growth",
@@ -62,7 +62,7 @@ const BOOKS = [
   },*/
   {
     title: "Khud ka nirmaan",
-  image: "/image /b12.png",
+  image: "./image/b12.png",
   price: 99,
   oldPrice: 199,
   category: "Self Growth",
