@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="theme-color" content="#0a0812">
+  <title>mr_newron_ | Psychology, Self Growth, Relationships</title>
+  <meta name="description" content="mr_newron_ ki eBooks - Psychology, Self Growth aur Relationships.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="try.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="logo">
+  <img src="/image /logo.jpg" alt="mr_newron_ logo">
+</div>
+
+    <h1 class="name">mr_newron_</h1>
+    <p class="tagline">Psychology <span>•</span> Self Growth <span>•</span> Relationships</p>
+    <div class="line"></div>
+  </header>
+
+  <main class="collection">
+    <div class="collection-head">
+      <div>
+        <p class="label">Collection</p>
+        <h2>Explore eBooks</h2>
+      </div>
+      <span class="count" id="bookCount"></span>
+    </div>
+
+    <!-- Books yahan JS se apne aap aayengi (bookdetails.js se) -->
+    <div id="searchSentinel"></div>
+    <div class="search" id="search">
+  <div class="search-box">
+    <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+    </svg>
+    <input id="searchInput" type="search" placeholder="Book ya topic search karo..."
+           autocomplete="off" autocapitalize="off" spellcheck="false"
+           enterkeyhint="search" aria-label="eBook search karo">
+    <button class="search-clear" id="searchClear" type="button" aria-label="Search hatao" hidden>✕</button>
+  </div>
+  <ul class="suggest" id="suggestList" role="listbox" hidden></ul>
+</div>
+    <div class="grid" id="bookGrid"></div>
+  </main>
+  <footer class="footer">
+  <div class="footer-line"></div>
+  <p class="footer-name">mr_newron_</p>
+  
+  <p class="footer-tag" >mrnewronofficial@gmail.com</p>
+  <p class="footer-tag">Psychology • Self Growth • Relationships</p>
+  <a class="footer-link" href="https://instagram.com/mr_newron_" target="_blank" rel="noopener noreferrer">
+    Instagram par follow karein
+  </a>
+  <p class="footer-copy">© <span id="year"></span> mr_newron_</p>
+</footer>
+
+  <!-- Order important hai: pehle bookdetails, phir main -->
+  <script src="bookdetails.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
