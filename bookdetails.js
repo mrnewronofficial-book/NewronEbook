@@ -20,6 +20,17 @@ const BOOKS = [
     keywords : ["man ka lalach", "lalach", "man", "greed", "desire", "self control", "discipline"],
     buyLink: "https://pages.razorpay.com/Mankalalach"
   },
+
+   {
+    title: "The Confidence",
+    image: "./con.png",
+    price: 99,
+    oldPrice: 149,
+    category: "Self-Improvement",
+    language: "Hindi",
+    keywords: ["the confidence", "confidence", "self confidence", "personality development", "self growth", "fear", "self esteem"],
+    buyLink: "https://rzp.io/rzp/TheConfidence"
+   },
 /*  {
     title: "The Laws of human nature",
     image: "/image /b2.png",
